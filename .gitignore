@@ -1,0 +1,59 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Generated output files
+*_converted.md
+*_cleaned.md
+extracted_images/
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+*.jpg
+*.png
+*.tiff
+*.bmp
+*.heic
+*.html
+*.eml
+*.msg
+*.epub
+*.odt
+*.rtf
+*.csv
+*.tsv
+*.rst
+*.org
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
